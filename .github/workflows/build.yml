@@ -32,7 +32,7 @@ jobs:
 
       - name: Extract upgraded project
         run: |
-          unzip -q -o NatureAmbientFireTV_Upgrade_Source.zip -d project
+          unzip -q -o NatureAmbientFireTV_Waterfall_Under25MB.zip -d project
 
       - name: Build APK
         working-directory: project/nature_src
