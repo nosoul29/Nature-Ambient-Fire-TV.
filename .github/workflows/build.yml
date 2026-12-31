@@ -5,7 +5,7 @@ on:
   push:
     paths:
       - 'NatureAmbientFireTV_Project.zip'
-      - 'NatureAmbientFireTV_Upgrade_Source.zip'
+      - 'NatureAmbientFireTV_Scenery_Upgrade_0.8x_Source.zip'
       - '.github/workflows/build.yml'
 
 jobs:
